@@ -1,4 +1,4 @@
-add_library(runwayctl_core STATIC flight.cpp runway.cpp)
+add_library(runwayctl_core STATIC runway.cpp tower.cpp)
 
 add_library(runwayctl::core ALIAS runwayctl_core)
 
