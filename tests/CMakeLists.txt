@@ -8,7 +8,7 @@ FetchContent_Declare(googletest
 
 FetchContent_MakeAvailable(googletest)
 
-add_executable(runwayctl_tests test_flight.cpp)
+add_executable(runwayctl_tests test_flight.cpp test_runway.cpp)
 
 target_link_libraries(runwayctl_tests PRIVATE runwayctl::core GTest::gtest_main)
 
